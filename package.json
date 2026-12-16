@@ -1,0 +1,27 @@
+{
+  "name": "the-kurnool-herald-static",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static public edition website and interactive E-Paper for The Kurnool Herald",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "npx serve out",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "next": "^16.0.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.4",
+    "@types/node": "^22.15.0",
+    "@types/react": "19.1.2",
+    "@types/react-dom": "19.1.2",
+    "tailwindcss": "^4.1.4",
+    "typescript": "^5.8.3"
+  }
+}

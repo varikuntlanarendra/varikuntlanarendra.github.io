@@ -1,0 +1,362 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: light;
+
+  --paper-light: #ffffff;
+  --paper-dark: #0e1014;
+  --surface-light: #f4f5f7;
+  --surface-dark: #171a21;
+  --elevated-light: #ffffff;
+  --elevated-dark: #1f232c;
+  --ink-light: #18181b;
+  --ink-dark: #f4f4f5;
+  --muted-light: #52525b;
+  --muted-dark: #a1a1aa;
+  --rule-light: #e4e4e7;
+  --rule-dark: #272b36;
+  --accent-light: #ed164d;
+  --accent-dark: #fb7185;
+  --cobalt-light: #18181b;
+  --cobalt-dark: #e4e4e7;
+
+  --bg-paper: var(--paper-light);
+  --bg-surface: var(--surface-light);
+  --bg-elevated: var(--elevated-light);
+  --text-ink: var(--ink-light);
+  --text-muted: var(--muted-light);
+  --border-rule: var(--rule-light);
+  --brand-crimson: var(--accent-light);
+  --brand-cobalt: var(--cobalt-light);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-paper: var(--paper-dark);
+  --bg-surface: var(--surface-dark);
+  --bg-elevated: var(--elevated-dark);
+  --text-ink: var(--ink-dark);
+  --text-muted: var(--muted-dark);
+  --border-rule: var(--rule-dark);
+  --brand-crimson: var(--accent-dark);
+  --brand-cobalt: var(--cobalt-dark);
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+/* Theme-aware masthead image visibility */
+.masthead-img-dark {
+  display: none;
+}
+.masthead-img-light {
+  display: block;
+}
+
+:root[data-theme="dark"] .masthead-img-light {
+  display: none;
+}
+:root[data-theme="dark"] .masthead-img-dark {
+  display: block;
+}
+
+@theme inline {
+  --color-paper: var(--bg-paper);
+  --color-surface: var(--bg-surface);
+  --color-elevated: var(--bg-elevated);
+  --color-ink: var(--text-ink);
+  --color-muted: var(--text-muted);
+  --color-rule: var(--border-rule);
+  --color-crimson: var(--brand-crimson);
+  --color-cobalt: var(--brand-cobalt);
+  --font-serif: "Times New Roman", Georgia, "Noto Sans Telugu", serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Telugu", sans-serif;
+}
+
+html {
+  background-color: var(--bg-paper);
+  color: var(--text-ink);
+  font-family: var(--font-sans);
+  accent-color: var(--brand-cobalt);
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-paper);
+  color: var(--text-ink);
+  line-height: 1.55;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+  text-wrap: balance;
+}
+
+.article-prose p {
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+
+/* Signature Herald Red Old-English Drop Cap */
+.herald-dropcap::first-letter {
+  float: left;
+  font-family: "Old English Text MT", "UnifrakturMaguntia", "Times New Roman", Georgia, serif;
+  font-size: 3.4rem;
+  line-height: 0.94;
+  padding-left: 0.06rem;
+  padding-right: 0.22rem;
+  padding-top: 0.08rem;
+  padding-bottom: 0.04rem;
+  color: var(--brand-crimson);
+  font-weight: 400;
+}
+
+/* Accessible Focus Rings */
+:where(a:any-link, button, input, select, textarea, summary):focus-visible {
+  outline: 3px solid var(--brand-cobalt);
+  outline-offset: 2px;
+}
+
+/* Visually hidden utility keeping focusable skip-links visible on focus */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* Broadsheet hairline rules */
+.broadsheet-double-rule {
+  border-top: 2px solid var(--brand-cobalt);
+  border-bottom: 1px solid var(--border-rule);
+}
+
+/* Native <dialog> modal backdrop */
+dialog.herald-dialog::backdrop {
+  background: rgb(12 14 18 / 0.72);
+  backdrop-filter: blur(4px);
+}
+
+dialog.herald-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes tkh-ticker-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.ticker-track {
+  animation: tkh-ticker-scroll 48s linear infinite;
+}
+
+.ticker-track:hover,
+.ticker-track:focus-within,
+.ticker-track.ticker-paused {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+    overflow-x: auto;
+    width: 100%;
+  }
+}
+
+@media (pointer: coarse) {
+  .touch-target {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* ============================================================================
+ * Kurnool Herald Masthead & Konda Reddy Buruju Intro Animation (~1.1s total)
+ * ============================================================================ */
+
+@keyframes tkh-stroke-draw {
+  0% {
+    stroke-dashoffset: var(--dash-len, 420);
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes tkh-stone-reveal {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes tkh-spire-rise {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scaleY(0.88);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scaleY(1);
+  }
+}
+
+@keyframes tkh-crest-bloom {
+  0% {
+    opacity: 0;
+    transform: scale(0.86);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes tkh-wordmark-left-in {
+  0% {
+    opacity: 0;
+    transform: translateX(14px);
+    filter: blur(2px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes tkh-wordmark-right-in {
+  0% {
+    opacity: 0;
+    transform: translateX(-14px);
+    filter: blur(2px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes tkh-rule-expand {
+  0% {
+    opacity: 0;
+    transform: scaleX(0);
+  }
+  100% {
+    opacity: 0.85;
+    transform: scaleX(1);
+  }
+}
+
+@keyframes tkh-pennant-sway {
+  0%, 100% {
+    transform: rotate(0deg) skewY(0deg);
+  }
+  50% {
+    transform: rotate(2.5deg) skewY(-2deg);
+  }
+}
+
+.tkh-buruju-animated .tkh-draw-drum {
+  --dash-len: 440;
+  stroke-dasharray: 440;
+  stroke-dashoffset: 440;
+  animation: tkh-stroke-draw 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.05s forwards;
+}
+
+.tkh-buruju-animated .tkh-draw-details {
+  --dash-len: 160;
+  stroke-dasharray: 160;
+  stroke-dashoffset: 160;
+  animation: tkh-stroke-draw 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.18s forwards;
+}
+
+.tkh-buruju-animated .tkh-draw-ground {
+  --dash-len: 240;
+  stroke-dasharray: 240;
+  stroke-dashoffset: 240;
+  animation: tkh-stroke-draw 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.12s forwards;
+}
+
+.tkh-buruju-animated .tkh-buruju-fill {
+  opacity: 0;
+  transform-origin: center 125px;
+  animation: tkh-stone-reveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) 0.3s forwards;
+}
+
+.tkh-buruju-animated .tkh-buruju-spire {
+  opacity: 0;
+  transform-origin: 80px 62px;
+  animation: tkh-spire-rise 0.5s cubic-bezier(0.22, 1, 0.36, 1) 0.42s forwards;
+}
+
+.tkh-buruju-animated .tkh-buruju-crest {
+  opacity: 0;
+  transform-origin: 80px 58px;
+  animation: tkh-crest-bloom 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.55s forwards;
+}
+
+.tkh-buruju-animated .tkh-pennant-wave {
+  transform-origin: 80.5px 11px;
+  animation: tkh-pennant-sway 4.5s ease-in-out 1.1s infinite;
+}
+
+.tkh-masthead-left {
+  animation: tkh-wordmark-left-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.15s both;
+}
+
+.tkh-masthead-right {
+  animation: tkh-wordmark-right-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+}
+
+.tkh-masthead-rule {
+  transform-origin: center;
+  animation: tkh-rule-expand 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.45s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tkh-buruju-animated .tkh-draw-drum,
+  .tkh-buruju-animated .tkh-draw-details,
+  .tkh-buruju-animated .tkh-draw-ground {
+    stroke-dashoffset: 0 !important;
+    animation: none !important;
+  }
+
+  .tkh-buruju-animated .tkh-buruju-fill,
+  .tkh-buruju-animated .tkh-buruju-spire,
+  .tkh-buruju-animated .tkh-buruju-crest,
+  .tkh-buruju-animated .tkh-pennant-wave,
+  .tkh-masthead-left,
+  .tkh-masthead-right,
+  .tkh-masthead-rule {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    animation: none !important;
+  }
+}
