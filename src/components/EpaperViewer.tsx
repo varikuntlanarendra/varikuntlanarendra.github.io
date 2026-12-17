@@ -21,7 +21,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { ArticleWithMeta } from "@/lib/content";
 import { formatIndianDate } from "@/lib/constants";
 import {
-  clippingPngUrl,
+  clippingJpgUrl,
   editionPdfUrl,
   epubUrl,
   mediaUrl,
@@ -846,7 +846,8 @@ export function EpaperViewer({
               {modalTab === "clip" ? (
                 <div className="flex flex-col items-center">
                   <img
-                    src={clippingPngUrl(editionDate, activeArticle.slug)}
+                    key={`${editionDate}-${activeArticle.slug}`}
+                    src={clippingJpgUrl(editionDate, activeArticle.slug)}
                     alt={`Newspaper clipping for ${activeArticle.headline}`}
                     className="max-w-full h-auto rounded-lg border border-rule shadow-md bg-white"
                   />

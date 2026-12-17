@@ -2,13 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/karnataka-appoints-372-prosecutors-to-fast-track-sc-st-atrocity-cases/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
+      <news:title>Karnataka Appoints 372 Prosecutors to Fast-Track SC/ST Atrocity Cases</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://varikuntlanarendra.github.io/article/2026-12-17/over-500-houses-demolished-in-patna/</loc>
     <news:news>
       <news:publication>
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Over 500 Houses Demolished in Patna</news:title>
     </news:news>
   </url>
@@ -19,19 +30,8 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Trust is Foundation of Economy, CAs are Its Custodians: CM</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/karnataka-appoints-372-prosecutors-to-fast-track-sc-st-atrocity-cases/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
-      <news:title>Karnataka Appoints 372 Prosecutors to Fast-Track SC/ST Atrocity Cases</news:title>
     </news:news>
   </url>
   <url>
@@ -41,30 +41,8 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Chandrababu Naidu to attend three programmes in Amaravati, Hyderabad</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/over-70-000-trees-missing-from-great-nicobar-project-records/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
-      <news:title>Over 70,000 Trees Missing from Great Nicobar Project Records</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/zelenskyy-ready-to-step-down-for-peace-will-the-russia-ukraine-war/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
-      <news:title>Zelenskyy Ready to Step Down for Peace Will the Russia-Ukraine War Finally End</news:title>
     </news:news>
   </url>
   <url>
@@ -74,8 +52,30 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Israeli Foreign Minister Apologises Over Anti-Arab Attacks</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/zelenskyy-ready-to-step-down-for-peace-will-the-russia-ukraine-war/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
+      <news:title>Zelenskyy Ready to Step Down for Peace Will the Russia-Ukraine War Finally End</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/over-70-000-trees-missing-from-great-nicobar-project-records/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
+      <news:title>Over 70,000 Trees Missing from Great Nicobar Project Records</news:title>
     </news:news>
   </url>
   <url>
@@ -85,7 +85,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Kurnool gymnasts earn national-level berths district players excel in state championships</news:title>
     </news:news>
   </url>
@@ -96,19 +96,8 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Christmas Candle Lighting Service Held in Kurnool</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/410-police-personnel-deployed-for-deeniyat-tabligh-ijtema-in-nandyal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
-      <news:title>410 Police Personnel Deployed for Deeniyat Tabligh Ijtema in Nandyal</news:title>
     </news:news>
   </url>
   <url>
@@ -118,8 +107,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Mystery Surrounds Death of 13-Year-Old Boy in Bihar Hostel, Mother Accuses Teacher</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/410-police-personnel-deployed-for-deeniyat-tabligh-ijtema-in-nandyal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
+      <news:title>410 Police Personnel Deployed for Deeniyat Tabligh Ijtema in Nandyal</news:title>
     </news:news>
   </url>
   <url>
@@ -129,7 +129,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>JMLBC Meeting Reviews Banking Services and Welfare Scheme Implementation</news:title>
     </news:news>
   </url>
@@ -140,19 +140,8 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Young Women Recruited for Deadly Espionage Game in Ukraine</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/vijay-diwas-celebrated-across-northeast-bangladesh-missions-mark-55th/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
-      <news:title>Vijay Diwas Celebrated Across Northeast; Bangladesh Missions Mark 55th Victory Day</news:title>
     </news:news>
   </url>
   <url>
@@ -162,8 +151,30 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>India-US Trade Deal Fails to Boost Stock Markets; Sensex and Nifty Extend Losses</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/vijay-diwas-celebrated-across-northeast-bangladesh-missions-mark-55th/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
+      <news:title>Vijay Diwas Celebrated Across Northeast; Bangladesh Missions Mark 55th Victory Day</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/bhutan-recognised-as-malaria-free-country-by-who/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
+      <news:title>Bhutan Recognised as Malaria-Free Country by WHO</news:title>
     </news:news>
   </url>
   <url>
@@ -173,7 +184,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Missile Attack Sinks Cargo Ship Near Gulf of Aden</news:title>
     </news:news>
   </url>
@@ -184,7 +195,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Vijay Government’s SUV Scheme for MLAs Sparks Political Controversy in Tamil Nadu</news:title>
     </news:news>
   </url>
@@ -195,8 +206,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Italy Moves to Ban Social Media Access for Children Under 13</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/uae-integrates-digital-services-for-issuance-and-attestation-of/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
+      <news:title>UAE Integrates Digital Services for Issuance and Attestation of Official Documents</news:title>
     </news:news>
   </url>
   <url>
@@ -206,7 +228,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Trump Vetoes Epstein Files Transparency Bill, Triggering Political Tensions in Washington</news:title>
     </news:news>
   </url>
@@ -217,19 +239,8 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>UK Plans Major Political Reform, Proposes Replacing House of Lords with Elected Senate</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/uae-integrates-digital-services-for-issuance-and-attestation-of/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
-      <news:title>UAE Integrates Digital Services for Issuance and Attestation of Official Documents</news:title>
     </news:news>
   </url>
   <url>
@@ -239,7 +250,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>China Builds Massive 315-Metre Dam, Showcasing Its Engineering Excellence</news:title>
     </news:news>
   </url>
@@ -250,7 +261,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Bengaluru to Host National Science Conference in February 2027</news:title>
     </news:news>
   </url>
@@ -261,7 +272,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Khelo India archery events inspire young talent in Khammam</news:title>
     </news:news>
   </url>
@@ -272,7 +283,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Challa Obulesu pushes for speedy completion of new municipal office</news:title>
     </news:news>
   </url>
@@ -283,19 +294,8 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Love Nature and Make Environmental Protection a Collective Responsibility: MLA Kotla</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/farmers-demand-removal-of-lands-from-22-a-prohibited-list-in-nandyal/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
-      <news:title>Farmers Demand Removal of Lands from 22-A Prohibited List in Nandyal</news:title>
     </news:news>
   </url>
   <url>
@@ -305,8 +305,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Congress Leaders Urged to Make PV Mohan’s Kurnool, Nandyal Visit a Success</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/farmers-demand-removal-of-lands-from-22-a-prohibited-list-in-nandyal/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
+      <news:title>Farmers Demand Removal of Lands from 22-A Prohibited List in Nandyal</news:title>
     </news:news>
   </url>
   <url>
@@ -316,7 +327,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>No Scientific Evidence Linking Toddy to Nipah, Says Jeevan Reddy</news:title>
     </news:news>
   </url>
@@ -327,7 +338,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>AISF Calls for Successful Protest Over Pending Fee Reimbursement Dues</news:title>
     </news:news>
   </url>
@@ -338,7 +349,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Health Department Needs Emergency Treatment, Says Bandi Sanjay</news:title>
     </news:news>
   </url>
@@ -349,19 +360,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Women’s Reservation Bill Opens New Avenues for Women in Politics: Gowru Charitha Reddy</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/dhone-mla-conducts-surprise-inspection-of-bc-girls-hostel/</loc>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/dhone-mla-conducts-surprise-inspection-of-bc-girls-hostel-srinivasa/</loc>
     <news:news>
       <news:publication>
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
-      <news:title>Dhone MLA Conducts Surprise Inspection of BC Girls’ Hostel</news:title>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
+      <news:title>Dhone MLA Conducts Surprise Inspection of BC Girls’ Hostel Srinivasa Reddy Dhone</news:title>
     </news:news>
   </url>
   <url>
@@ -371,7 +382,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Bayyaram farmers embrace crop diversification to tackle El Niño</news:title>
     </news:news>
   </url>
@@ -382,7 +393,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Chintal Residents Demand Basic Amenities at Crematorium</news:title>
     </news:news>
   </url>
@@ -393,19 +404,8 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Is Actress Keerthy Suresh Planning to Enter Politics?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/rukmini-vasanth-says-talent-should-not-be-linked-to-marriage/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
-      <news:title>Rukmini Vasanth Says Talent Should Not Be Linked to Marriage</news:title>
     </news:news>
   </url>
   <url>
@@ -415,8 +415,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Sree Vishnu, Bhanu Bogavarapu join hands for family entertainer</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/rukmini-vasanth-says-talent-should-not-be-linked-to-marriage/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
+      <news:title>Rukmini Vasanth Says Talent Should Not Be Linked to Marriage</news:title>
     </news:news>
   </url>
   <url>
@@ -426,7 +437,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Bank FDs Offer Attractive Returns of Up to 8.25%</news:title>
     </news:news>
   </url>
@@ -437,7 +448,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>India Emerges as Global Leader in AI Talent, Surpasses US and China</news:title>
     </news:news>
   </url>
@@ -448,19 +459,8 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Google Allows Schools to Disable AI Features</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/meta-introduces-muse-ai-agent-to-handle-everyday-tasks/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
-      <news:title>Meta Introduces Muse AI Agent to Handle Everyday Tasks</news:title>
     </news:news>
   </url>
   <url>
@@ -470,19 +470,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>India Moves Towards Indigenous Bullet Trains, First Service Expected in 2027</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/the-river-that-disappeared-in-just-four-days/</loc>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/meta-introduces-muse-ai-agent-to-handle-everyday-tasks/</loc>
     <news:news>
       <news:publication>
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
-      <news:title>The River That Disappeared in Just Four Days</news:title>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
+      <news:title>Meta Introduces Muse AI Agent to Handle Everyday Tasks</news:title>
     </news:news>
   </url>
   <url>
@@ -492,8 +492,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>ABC Juice: A Nutrient-Packed Drink – Know Its Health Benefits and Who Can Consume It</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-17/the-river-that-disappeared-in-just-four-days/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
+      <news:title>The River That Disappeared in Just Four Days</news:title>
     </news:news>
   </url>
   <url>
@@ -503,7 +514,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:14:36.879Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:31:03.088Z</news:publication_date>
       <news:title>Cognizant Announces Salary Hikes from April 2027</news:title>
     </news:news>
   </url>
@@ -514,19 +525,8 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Chhattisgarh Adivasi Protest</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/india-and-us-reach-interim-trade-agreement-after-22-months-of/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
-      <news:title>India and US Reach Interim Trade Agreement After 22 Months of Negotiations</news:title>
     </news:news>
   </url>
   <url>
@@ -536,8 +536,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Rajnath Singh Urges Defence PSUs to Focus on Innovation</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/india-and-us-reach-interim-trade-agreement-after-22-months-of/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
+      <news:title>India and US Reach Interim Trade Agreement After 22 Months of Negotiations</news:title>
     </news:news>
   </url>
   <url>
@@ -547,8 +558,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Kurnool Shikaris seek ST status, allege denial of welfare benefits</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/cm-revanth-reddy-meets-president-droupadi-murmu/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
+      <news:title>CM Revanth Reddy Meets President Droupadi Murmu</news:title>
     </news:news>
   </url>
   <url>
@@ -558,7 +580,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Indian Pharma Company Launches New Antibiotic Zaynich to Fight Drug-Resistant Bacterial Infections</news:title>
     </news:news>
   </url>
@@ -569,7 +591,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>NCC cadets should strive for nation-building and social service: Headmaster</news:title>
     </news:news>
   </url>
@@ -580,7 +602,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Rahul Gandhi Raises Questions Over India-US Trade Agreement</news:title>
     </news:news>
   </url>
@@ -591,8 +613,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Ali Sagar Reservoir: Telangana’s Waterbody That Resembles the Map of India</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/supreme-court-directs-centre-to-submit-air-india-ai171-crash/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
+      <news:title>Supreme Court Directs Centre to Submit Air India AI171 Crash Investigation Report in Sealed Cover</news:title>
     </news:news>
   </url>
   <url>
@@ -602,7 +635,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Centre to Send Two Teams to Arunachal Pradesh for Siang Upper Multipurpose Project Consultations</news:title>
     </news:news>
   </url>
@@ -613,30 +646,8 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Gadkari Says Cab and Bike Taxi Services Will Not Be Allowed in India as Long as He Remains in Office</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/supreme-court-directs-centre-to-submit-air-india-ai171-crash/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
-      <news:title>Supreme Court Directs Centre to Submit Air India AI171 Crash Investigation Report in Sealed Cover</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/haryana-launches-bhu-mitra-app-to-provide-digital-access-to-land-records/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
-      <news:title>Haryana Launches ‘Bhu-Mitra’ App to Provide Digital Access to Land Records</news:title>
     </news:news>
   </url>
   <url>
@@ -646,7 +657,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Two Passenger Aircraft Collide at New York’s JFK Airport, Three Injured</news:title>
     </news:news>
   </url>
@@ -657,8 +668,30 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Supreme Court Agrees to Hear Plea Challenging Women&apos;s Reservation and Delimitation Laws</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/haryana-launches-bhu-mitra-app-to-provide-digital-access-to-land-records/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
+      <news:title>Haryana Launches ‘Bhu-Mitra’ App to Provide Digital Access to Land Records</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/sri-lankan-president-s-republic-day-invitation-sparks-political-row-in/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
+      <news:title>Sri Lankan President’s Republic Day Invitation Sparks Political Row in Tamil Nadu</news:title>
     </news:news>
   </url>
   <url>
@@ -668,19 +701,8 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Warren Buffett’s Will Reveals Surprise Wealth Shares for Employees</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/sri-lankan-president-s-republic-day/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
-      <news:title>Sri Lankan President’s Republic Day</news:title>
     </news:news>
   </url>
   <url>
@@ -690,30 +712,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Abu Dhabi Court Orders Two Men to Repay Dh174,800 in Telegram Investment Scam</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/invitation-sparks-political-row-in-tamil-nadu/</loc>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/sudanese-army-airstrike-targets-rsf-training-camp-in-darfur-leaving-160/</loc>
     <news:news>
       <news:publication>
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
-      <news:title>Invitation Sparks Political Row in Tamil Nadu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/leaving-160-dead-and-around-200-injured/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
-      <news:title>Leaving 160 Dead and Around 200 Injured</news:title>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
+      <news:title>Sudanese Army Airstrike Targets RSF Training Camp in Darfur Leaving 160 Dead and Around 200 Injured</news:title>
     </news:news>
   </url>
   <url>
@@ -723,7 +734,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Stock Markets Trade Cautiously Sensex at 84,576.74 and Nifty at 25,925.45</news:title>
     </news:news>
   </url>
@@ -734,7 +745,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>OU Lecturer Secures Patent for Chemical-Free Neera Preservation Technology</news:title>
     </news:news>
   </url>
@@ -745,8 +756,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>11 Red Sandalwood Smugglers Arrested in Tirupati Police Seize 10 Logs</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/konda-surekha-says-no-one-can-act-arbitrarily-in-congress/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
+      <news:title>Konda Surekha Says ‘No One Can Act Arbitrarily in Congress’</news:title>
     </news:news>
   </url>
   <url>
@@ -756,7 +778,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Polavaram Retaining Wall Collapses Again, Raising Concerns Over Construction Quality</news:title>
     </news:news>
   </url>
@@ -767,7 +789,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Chandrababu Naidu Sets 80% Citizen Satisfaction Target for Officials</news:title>
     </news:news>
   </url>
@@ -778,19 +800,8 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Warangal doctors perform Rs 60,000 surgery free of cost for blind man</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/arvind-questions-scientific-basis-for-toddy-sales-restrictions/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
-      <news:title>Arvind questions scientific basis for toddy sales restrictions</news:title>
     </news:news>
   </url>
   <url>
@@ -800,8 +811,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Three Arrested for Illegal Kidney Transplant After Man Was Lured With Money</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/arvind-questions-scientific-basis-for-toddy-sales-restrictions/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
+      <news:title>Arvind questions scientific basis for toddy sales restrictions</news:title>
     </news:news>
   </url>
   <url>
@@ -811,7 +833,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Nama slams alleged smear campaign against KTR</news:title>
     </news:news>
   </url>
@@ -822,7 +844,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Relief for toddy tappers as government eases restrictions</news:title>
     </news:news>
   </url>
@@ -833,7 +855,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Karimnagar Collector Directs Officials to Expedite First-Phase Indiramma Housing Construction</news:title>
     </news:news>
   </url>
@@ -844,7 +866,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>KTR in the Spotlight as Political Controversy Puts BRS on the Defensive</news:title>
     </news:news>
   </url>
@@ -855,7 +877,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Telangana Health Department Reports</news:title>
     </news:news>
   </url>
@@ -866,19 +888,8 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Mythri Movie Makers Clarify Postponement of ‘Varanasi’</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/tollywood-superstars-mahesh-and-allu-arjun-gear-up-for-imax-expansion/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
-      <news:title>Tollywood Superstars Mahesh and Allu Arjun Gear Up for IMAX Expansion</news:title>
     </news:news>
   </url>
   <url>
@@ -888,8 +899,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Shah Rukh Khan’s ‘King’ Trailer Creates a Buzz; Three Leading Actresses and Three Superstars Add Star Power</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/tollywood-superstars-mahesh-and-allu-arjun-gear-up-for-imax-expansion/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
+      <news:title>Tollywood Superstars Mahesh and Allu Arjun Gear Up for IMAX Expansion</news:title>
     </news:news>
   </url>
   <url>
@@ -899,7 +921,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Centre Eases SIM-Binding Rules, Bringing Relief to WhatsApp Users</news:title>
     </news:news>
   </url>
@@ -910,19 +932,8 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>NASA Astronaut Captures Stunning Meteor Images from Space; Photographs Go Viral</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/simple-tips-to-fix-slow-phone-charging-and-improve-charging-speed/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>The Kurnool Herald</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
-      <news:title>Simple Tips to Fix Slow Phone Charging and Improve Charging Speed</news:title>
     </news:news>
   </url>
   <url>
@@ -932,19 +943,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Jio Launches Smart School Platform in Telangana to Digitise Education</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/irregular-meal-timings-can-lead-to-several-health-problems-experts-warn/</loc>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/simple-tips-to-fix-slow-phone-charging-and-improve-charging-speed/</loc>
     <news:news>
       <news:publication>
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
-      <news:title>Irregular Meal Timings Can Lead to Several Health Problems, Experts Warn</news:title>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
+      <news:title>Simple Tips to Fix Slow Phone Charging and Improve Charging Speed</news:title>
     </news:news>
   </url>
   <url>
@@ -954,8 +965,19 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Walnuts Provide Numerous Health Benefits, From Better Digestion to Improved Heart Health</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://varikuntlanarendra.github.io/article/2026-12-16/irregular-meal-timings-can-lead-to-several-health-problems-experts-warn/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>The Kurnool Herald</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
+      <news:title>Irregular Meal Timings Can Lead to Several Health Problems, Experts Warn</news:title>
     </news:news>
   </url>
   <url>
@@ -965,7 +987,7 @@
         <news:name>The Kurnool Herald</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-17T18:44:12.979Z</news:publication_date>
+      <news:publication_date>2026-12-17T19:30:01.826Z</news:publication_date>
       <news:title>Egg Whites vs Egg Yolks: Which Contains More Protein?</news:title>
     </news:news>
   </url>

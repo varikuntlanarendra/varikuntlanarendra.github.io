@@ -1,4 +1,4 @@
-const CACHE_NAME = "tkh-epaper-static-v1";
+const CACHE_NAME = "tkh-epaper-static-v2";
 const PRECACHE_URLS = [
   "/",
   "/epaper/",

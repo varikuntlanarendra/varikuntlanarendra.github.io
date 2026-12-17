@@ -12,7 +12,7 @@ import {
   getAllArticleParams,
   getArticleDetail,
 } from "@/lib/content";
-import { clippingPngUrl, mediaUrl } from "@/lib/urls";
+import { clippingJpgUrl, mediaUrl } from "@/lib/urls";
 
 export function generateStaticParams() {
   return getAllArticleParams();
@@ -29,7 +29,7 @@ export async function generateMetadata({
 
   const { article, edition } = detail;
   const siteUrl = getSiteUrl();
-  const clippingUrl = `${siteUrl}${clippingPngUrl(editionDate, slug)}`;
+  const clippingUrl = `${siteUrl}${clippingJpgUrl(editionDate, slug)}`;
   const excerpt = article.body.slice(0, 170).replace(/\s+/g, " ").trim() + "…";
 
   return {
@@ -76,7 +76,7 @@ export default async function ArticlePage({
   const formattedDate = formatIndianDate(editionDate);
   const siteUrl = getSiteUrl();
   const articleUrl = `${siteUrl}/article/${editionDate}/${slug}`;
-  const clippingUrl = clippingPngUrl(editionDate, slug);
+  const clippingUrl = clippingJpgUrl(editionDate, slug);
 
   const jsonLd = {
     "@context": "https://schema.org",

@@ -9,7 +9,7 @@ import {
   getAllEpaperArticleParams,
   getEditionBundle,
 } from "@/lib/content";
-import { clippingPngUrl } from "@/lib/urls";
+import { clippingJpgUrl } from "@/lib/urls";
 
 export function generateStaticParams() {
   return getAllEpaperArticleParams();
@@ -28,7 +28,7 @@ export async function generateMetadata({
   if (!article) return { title: "Article Not Found" };
 
   const siteUrl = getSiteUrl();
-  const clippingUrl = `${siteUrl}${clippingPngUrl(editionDate, slug)}`;
+  const clippingUrl = `${siteUrl}${clippingJpgUrl(editionDate, slug)}`;
   const formatted = formatIndianDate(editionDate);
   const excerpt = article.body.slice(0, 160).replace(/\s+/g, " ").trim() + "…";
 

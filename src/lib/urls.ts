@@ -3,8 +3,8 @@ export function mediaUrl(key: string): string {
   return `/media/${clean}`;
 }
 
-export function clippingPngUrl(editionDate: string, slug: string): string {
-  return `/clippings/${editionDate}/${slug}.png`;
+export function clippingJpgUrl(editionDate: string, slug: string): string {
+  return `/clippings/${editionDate}/${slug}.jpg`;
 }
 
 export function epubUrl(editionDate: string): string {

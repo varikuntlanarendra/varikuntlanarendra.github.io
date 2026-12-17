@@ -2,7 +2,7 @@
 
 import { Check, Download, FileText, Link2, Share2 } from "lucide-react";
 import { useState } from "react";
-import { clippingPdfUrl, clippingPngUrl } from "@/lib/urls";
+import { clippingJpgUrl, clippingPdfUrl } from "@/lib/urls";
 
 interface ShareToolbarProps {
   editionDate: string;
@@ -54,7 +54,7 @@ export function ShareToolbar({
   const [statusMsg, setStatusMsg] = useState<string>("");
   const [sharingImage, setSharingImage] = useState(false);
 
-  const clippingImgUrl = clippingPngUrl(editionDate, slug);
+  const clippingImgUrl = clippingJpgUrl(editionDate, slug);
   const clippingDownloadUrl = clippingImgUrl;
   const pdfUrl = clippingPdfUrl(editionDate, slug);
 
@@ -72,8 +72,8 @@ export function ShareToolbar({
             const blob = await resp.blob();
             const file = new File(
               [blob],
-              `kurnool-herald-${editionDate}-${slug}.png`,
-              { type: "image/png" }
+              `kurnool-herald-${editionDate}-${slug}.jpg`,
+              { type: "image/jpeg" }
             );
             if (navigator.canShare && navigator.canShare({ files: [file] })) {
               await navigator.share({
@@ -124,7 +124,7 @@ export function ShareToolbar({
       <div className="flex flex-wrap items-center gap-2">
         <a
           href={clippingDownloadUrl}
-          download={`kurnool-herald-${editionDate}-${slug}.png`}
+          download={`kurnool-herald-${editionDate}-${slug}.jpg`}
           className="touch-target inline-flex items-center gap-2 rounded-full bg-crimson px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:opacity-90"
         >
           <Download className="h-4 w-4" aria-hidden="true" />
