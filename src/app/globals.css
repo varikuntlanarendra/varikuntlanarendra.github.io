@@ -1,5 +1,12 @@
 @import "tailwindcss";
 
+/* Narrow phones plus phones held sideways (wide but very short). */
+@custom-variant phone {
+  @media (max-width: 639px), (max-height: 500px) {
+    @slot;
+  }
+}
+
 :root {
   color-scheme: light;
 

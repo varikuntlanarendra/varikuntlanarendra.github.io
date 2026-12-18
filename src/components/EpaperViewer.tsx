@@ -433,7 +433,7 @@ export function EpaperViewer({
                   : "border-rule bg-surface text-ink hover:bg-paper"
               }`}
             >
-              {showHotspots ? "Hide Outlines" : "Highlight Stories"}
+              {showHotspots ? "Hide Highlights" : "Highlight Stories"}
             </button>
 
             <div className="inline-flex items-center rounded border border-rule bg-surface">
@@ -608,16 +608,16 @@ export function EpaperViewer({
                         }}
                         className={`group absolute cursor-pointer rounded-[3px] text-left transition-all duration-150 focus-visible:z-20 ${
                           isSelected
-                            ? "border-2 border-crimson bg-crimson/12 ring-4 ring-crimson/20 z-10"
+                            ? "bg-crimson/15 z-10"
                             : isHovered
-                              ? "border-2 border-ink bg-ink/10 shadow-[0_0_0_4px_rgba(24,24,27,0.12)] z-10"
+                              ? "bg-black/10 z-10"
                               : showHotspots
-                                ? "border border-ink/35 bg-ink/[0.03] hover:border-ink"
-                                : "border border-transparent"
+                                ? "bg-black/[0.06]"
+                                : "bg-transparent"
                         }`}
                       >
                         {rIdx === 0 && (isHovered || isSelected) && (
-                          <span className="pointer-events-none absolute bottom-2 left-2 right-2 inline-flex max-w-full items-center gap-1.5 rounded-md bg-ink/90 px-3 py-1.5 text-xs font-semibold text-white shadow-lg">
+                          <span className="pointer-events-none absolute bottom-2 left-2 right-2 inline-flex max-w-full items-center gap-1.5 rounded-md bg-zinc-900/90 px-3 py-1.5 text-xs font-semibold text-white shadow-lg">
                             <span className="line-clamp-2">{article.headline}</span>
                           </span>
                         )}
@@ -734,14 +734,14 @@ export function EpaperViewer({
         ref={dialogRef}
         closedby="any"
         aria-labelledby="epaper-article-dialog-title"
-        className="herald-dialog m-auto w-[min(96vw,880px)] max-h-[92dvh] rounded-xl border border-rule bg-paper p-0 text-ink shadow-2xl"
+        className="herald-dialog m-auto w-[min(96vw,880px)] max-h-[92dvh] rounded-xl border border-rule bg-paper p-0 text-ink shadow-2xl phone:m-0 phone:h-dvh phone:max-h-none phone:w-full phone:max-w-none phone:rounded-none phone:border-0"
       >
         {activeArticle && (
           <>
             {/* Dialog Header */}
-            <div className="flex items-start justify-between gap-3 border-b border-rule bg-surface/80 px-4 py-3 sm:px-6">
+            <div className="flex items-start justify-between gap-3 border-b border-rule bg-surface/80 px-4 py-3 sm:px-6 phone:py-2">
               <div className="min-w-0">
-                <div className="flex flex-wrap items-center gap-2 text-xs">
+                <div className="flex flex-wrap items-center gap-2 text-xs phone:gap-x-1.5 phone:gap-y-0.5">
                   <span
                     className="rounded px-2 py-0.5 font-bold uppercase tracking-wider text-white"
                     style={{ backgroundColor: activeArticle.sectionAccent }}
@@ -759,7 +759,7 @@ export function EpaperViewer({
                 </div>
                 <h1
                   id="epaper-article-dialog-title"
-                  className="mt-1.5 font-serif text-lg sm:text-2xl font-bold leading-tight text-ink"
+                  className="mt-1.5 font-serif text-lg sm:text-2xl font-bold leading-tight text-ink phone:mt-1 phone:line-clamp-3 phone:text-base phone:leading-snug"
                 >
                   {activeArticle.headline}
                 </h1>
@@ -776,7 +776,7 @@ export function EpaperViewer({
             </div>
 
             {/* Clip / Text Mode Toggle & Edition Article Nav */}
-            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-rule bg-paper px-4 py-2 sm:px-6">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-rule bg-paper px-4 py-2 sm:px-6 phone:flex-nowrap phone:py-1.5">
               <div
                 role="tablist"
                 aria-label="Article view mode"
@@ -817,39 +817,46 @@ export function EpaperViewer({
                   type="button"
                   onClick={() => navigateArticle(-1)}
                   disabled={activeArticleIndex <= 0}
-                  className="touch-target inline-flex items-center gap-1 rounded border border-rule bg-surface px-2.5 py-1.5 text-xs font-medium text-ink disabled:opacity-40 hover:bg-paper"
+                  aria-label="Previous story"
+                  className="touch-target inline-flex items-center justify-center gap-1 rounded border border-rule bg-surface px-2.5 py-1.5 text-xs font-medium text-ink disabled:opacity-40 hover:bg-paper"
                 >
                   <ChevronLeft className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>Prev Story</span>
+                  <span className="phone:hidden">Prev Story</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => navigateArticle(1)}
                   disabled={activeArticleIndex >= articles.length - 1}
-                  className="touch-target inline-flex items-center gap-1 rounded border border-rule bg-surface px-2.5 py-1.5 text-xs font-medium text-ink disabled:opacity-40 hover:bg-paper"
+                  aria-label="Next story"
+                  className="touch-target inline-flex items-center justify-center gap-1 rounded border border-rule bg-surface px-2.5 py-1.5 text-xs font-medium text-ink disabled:opacity-40 hover:bg-paper"
                 >
-                  <span>Next Story</span>
+                  <span className="phone:hidden">Next Story</span>
                   <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
                 </button>
                 <Link
                   href={`/article/${editionDate}/${activeArticle.slug}`}
-                  className="touch-target inline-flex items-center gap-1 rounded border border-rule bg-surface px-2.5 py-1.5 text-xs font-medium text-crimson hover:bg-paper"
+                  aria-label="Open article page"
+                  className="touch-target inline-flex items-center justify-center gap-1 rounded border border-rule bg-surface px-2.5 py-1.5 text-xs font-medium text-crimson hover:bg-paper"
                 >
                   <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span className="hidden sm:inline">Article Page</span>
+                  <span className="phone:hidden">Article Page</span>
                 </Link>
               </div>
             </div>
 
-            {/* Scrollable Body */}
-            <div className="flex-1 overflow-y-auto px-4 py-4 sm:px-6">
+            {/* Scrollable Body — basis auto (not flex-1's 0%) so it keeps its height
+                in an auto-height dialog; keyed so each story starts at the top */}
+            <div
+              key={`${activeArticle.slug}-${modalTab}`}
+              className="min-h-0 flex-auto overflow-y-auto overscroll-contain px-4 py-4 sm:px-6 phone:px-3 phone:py-3"
+            >
               {modalTab === "clip" ? (
-                <div className="flex flex-col items-center">
+                <div className="flex flex-col items-center phone:block">
                   <img
                     key={`${editionDate}-${activeArticle.slug}`}
                     src={clippingJpgUrl(editionDate, activeArticle.slug)}
                     alt={`Newspaper clipping for ${activeArticle.headline}`}
-                    className="max-w-full h-auto rounded-lg border border-rule shadow-md bg-white"
+                    className="max-w-full h-auto rounded-lg border border-rule shadow-md bg-white phone:mx-auto phone:block phone:rounded-md phone:shadow-sm"
                   />
                 </div>
               ) : (
@@ -872,16 +879,39 @@ export function EpaperViewer({
                     ))}
                 </article>
               )}
+
+              {/* Phones: social icons sit after the story so the footer stays one row */}
+              <div className="mt-4 hidden justify-center border-t border-rule pt-3 phone:flex">
+                <ShareToolbar
+                  editionDate={editionDate}
+                  slug={activeArticle.slug}
+                  headline={activeArticle.headline}
+                  shareUrl={articleShareUrl}
+                  parts="social"
+                />
+              </div>
             </div>
 
             {/* Footer Download & Share Toolbar */}
-            <div className="border-t border-rule bg-surface/80 px-4 py-3 sm:px-6">
-              <ShareToolbar
-                editionDate={editionDate}
-                slug={activeArticle.slug}
-                headline={activeArticle.headline}
-                shareUrl={articleShareUrl}
-              />
+            <div className="border-t border-rule bg-surface/80 px-4 py-3 sm:px-6 phone:py-2">
+              <div className="phone:hidden">
+                <ShareToolbar
+                  editionDate={editionDate}
+                  slug={activeArticle.slug}
+                  headline={activeArticle.headline}
+                  shareUrl={articleShareUrl}
+                />
+              </div>
+              <div className="hidden phone:block">
+                <ShareToolbar
+                  editionDate={editionDate}
+                  slug={activeArticle.slug}
+                  headline={activeArticle.headline}
+                  shareUrl={articleShareUrl}
+                  compact
+                  parts="primary"
+                />
+              </div>
             </div>
           </>
         )}

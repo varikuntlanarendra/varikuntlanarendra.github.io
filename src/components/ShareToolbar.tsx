@@ -10,6 +10,8 @@ interface ShareToolbarProps {
   headline: string;
   shareUrl: string;
   compact?: boolean;
+  /** Render only the download/share buttons, only the social icons, or both. */
+  parts?: "all" | "primary" | "social";
 }
 
 function WhatsAppIcon() {
@@ -50,6 +52,7 @@ export function ShareToolbar({
   headline,
   shareUrl,
   compact = false,
+  parts = "all",
 }: ShareToolbarProps) {
   const [statusMsg, setStatusMsg] = useState<string>("");
   const [sharingImage, setSharingImage] = useState(false);
@@ -121,6 +124,7 @@ export function ShareToolbar({
   return (
     <div className="flex flex-wrap items-center justify-between gap-3">
       {/* Primary Download & Native Share */}
+      {parts !== "social" && (
       <div className="flex flex-wrap items-center gap-2">
         <a
           href={clippingDownloadUrl}
@@ -151,9 +155,17 @@ export function ShareToolbar({
           <Share2 className="h-4 w-4" aria-hidden="true" />
           <span>{sharingImage ? "Preparing…" : "Share"}</span>
         </button>
+
+        {parts === "primary" && (
+          <span aria-live="polite" className="text-xs font-medium text-emerald-700 dark:text-emerald-400">
+            {statusMsg}
+          </span>
+        )}
       </div>
+      )}
 
       {/* Consistent Brand-Colored Icon-Only Social Share Buttons */}
+      {parts !== "primary" && (
       <div className="flex items-center gap-2">
         <a
           href={`https://wa.me/?text=${encodedText}%20${encodedUrl}`}
@@ -221,6 +233,7 @@ export function ShareToolbar({
           {statusMsg}
         </span>
       </div>
+      )}
     </div>
   );
 }
