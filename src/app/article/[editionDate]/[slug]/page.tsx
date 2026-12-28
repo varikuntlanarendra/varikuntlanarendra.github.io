@@ -3,9 +3,16 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArticlePhotoGallery } from "@/components/ArticlePhotoGallery";
+import { BreakingArticleView } from "@/components/BreakingArticleView";
 import { ShareToolbar } from "@/components/ShareToolbar";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import {
+  breakingHref,
+  breakingShareImage,
+  findSection,
+  getBreakingArticle,
+} from "@/lib/breaking";
 import { formatIndianDate, getSiteUrl, PUBLICATION } from "@/lib/constants";
 import {
   getActiveSections,
@@ -24,6 +31,36 @@ export async function generateMetadata({
   params: Promise<{ editionDate: string; slug: string }>;
 }): Promise<Metadata> {
   const { editionDate, slug } = await params;
+  const breaking = getBreakingArticle(editionDate, slug);
+  if (breaking) {
+    const summary =
+      breaking.subhead || breaking.body.slice(0, 170).replace(/\s+/g, " ").trim() + "…";
+    const image = breakingShareImage(breaking);
+    return {
+      title: breaking.headline,
+      description: summary,
+      alternates: { canonical: breakingHref(breaking) },
+      openGraph: {
+        type: "article",
+        title: breaking.headline,
+        description: summary,
+        url: breakingHref(breaking),
+        siteName: PUBLICATION.name,
+        publishedTime: breaking.publishedAt,
+        modifiedTime: breaking.updatedAt,
+        section: findSection(getActiveSections(), breaking.sectionSlug)?.name,
+        authors: breaking.byline ? [breaking.byline] : undefined,
+        images: image ? [{ url: image, alt: breaking.headline }] : undefined,
+      },
+      twitter: {
+        card: "summary_large_image",
+        title: breaking.headline,
+        description: summary,
+        images: image ? [image] : undefined,
+      },
+    };
+  }
+
   const detail = getArticleDetail(editionDate, slug);
   if (!detail) return { title: "Article Not Found" };
 
@@ -68,6 +105,9 @@ export default async function ArticlePage({
   params: Promise<{ editionDate: string; slug: string }>;
 }) {
   const { editionDate, slug } = await params;
+  const breaking = getBreakingArticle(editionDate, slug);
+  if (breaking) return <BreakingArticleView article={breaking} />;
+
   const detail = getArticleDetail(editionDate, slug);
   if (!detail) notFound();
 

@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { breakingDate, getBreakingArticles } from "./breaking";
 import type { TickerItemView } from "@/components/NewsTicker";
 
 export interface SectionItem {
@@ -251,6 +252,9 @@ export function getAllArticleParams(): Array<{ editionDate: string; slug: string
     for (const art of bundle.articles) {
       params.push({ editionDate: ed.editionDate, slug: art.slug });
     }
+  }
+  for (const b of getBreakingArticles()) {
+    params.push({ editionDate: breakingDate(b), slug: b.slug });
   }
   return params;
 }

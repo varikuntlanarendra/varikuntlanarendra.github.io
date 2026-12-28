@@ -5,6 +5,7 @@
   "description": "Static public edition website and interactive E-Paper for The Kurnool Herald",
   "scripts": {
     "dev": "next dev",
+    "prebuild": "node scripts/inject-breaking.mjs",
     "build": "next build",
     "start": "npx serve out",
     "typecheck": "tsc --noEmit",

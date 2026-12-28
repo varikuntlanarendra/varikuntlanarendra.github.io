@@ -7,6 +7,8 @@ import { formatIndianDate } from "@/lib/constants";
 
 interface SearchIndexEntry {
   id: number;
+  /** Web-only breaking story, not in the e-paper. */
+  breaking?: boolean;
   editionDate: string;
   dayOfWeek: string;
   pageNumber: number;
@@ -245,13 +247,15 @@ export function SearchClient({ sections, dates }: SearchClientProps) {
                       >
                         Read Full Story →
                       </Link>
-                      <Link
-                        href={`/epaper/${r.editionDate}/page/${r.pageNumber}/article/${r.slug}`}
-                        className="inline-flex items-center gap-1.5 text-crimson hover:underline"
-                      >
-                        <Newspaper className="h-4 w-4" aria-hidden="true" />
-                        <span>View in E-Paper</span>
-                      </Link>
+                      {!r.breaking && (
+                        <Link
+                          href={`/epaper/${r.editionDate}/page/${r.pageNumber}/article/${r.slug}`}
+                          className="inline-flex items-center gap-1.5 text-crimson hover:underline"
+                        >
+                          <Newspaper className="h-4 w-4" aria-hidden="true" />
+                          <span>View in E-Paper</span>
+                        </Link>
+                      )}
                     </div>
                   </li>
                 ))}

@@ -2,17 +2,26 @@
 
 import { Pause, Play, Radio } from "lucide-react";
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 export interface TickerItemView {
   id: string;
   label: string;
   text: string;
   href: string;
+  /** ISO time after which the item leaves the ticker. */
+  until?: string;
 }
 
-export function NewsTicker({ items }: { items: TickerItemView[] }) {
+export function NewsTicker({ items: allItems }: { items: TickerItemView[] }) {
   const [paused, setPaused] = useState(false);
+
+  const [items, setItems] = useState(allItems);
+
+  // The site is static, so drop breaking news that has run its time.
+  useEffect(() => {
+    setItems(allItems.filter((i) => !i.until || Date.now() < Date.parse(i.until)));
+  }, [allItems]);
 
   if (items.length === 0) return null;
 

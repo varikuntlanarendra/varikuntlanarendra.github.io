@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Calendar, Newspaper, Search } from "lucide-react";
 import { PUBLICATION } from "@/lib/constants";
+import { withBreakingTicker } from "@/lib/breaking";
 import { getLiveTickerItems } from "@/lib/content";
 import { MastheadWordmark } from "./MastheadSvg";
 import { NewsTicker } from "./NewsTicker";
@@ -24,7 +25,7 @@ export function SiteHeader({
 }: SiteHeaderProps) {
   const isTodayActive = activeNav ? activeNav === "home" : !activeSectionSlug;
   const isEpaperActive = activeNav === "epaper";
-  const ticker = showTicker ? getLiveTickerItems() : [];
+  const ticker = showTicker ? withBreakingTicker(getLiveTickerItems()) : [];
 
   return (
     <header className="bg-paper">

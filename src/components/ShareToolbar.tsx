@@ -5,7 +5,8 @@ import { useState } from "react";
 import { clippingJpgUrl, clippingPdfUrl } from "@/lib/urls";
 
 interface ShareToolbarProps {
-  editionDate: string;
+  /** Print edition date. Left out for web-only stories, which have no clipping. */
+  editionDate?: string;
   slug: string;
   headline: string;
   shareUrl: string;
@@ -57,9 +58,8 @@ export function ShareToolbar({
   const [statusMsg, setStatusMsg] = useState<string>("");
   const [sharingImage, setSharingImage] = useState(false);
 
-  const clippingImgUrl = clippingJpgUrl(editionDate, slug);
-  const clippingDownloadUrl = clippingImgUrl;
-  const pdfUrl = clippingPdfUrl(editionDate, slug);
+  const clippingImgUrl = editionDate ? clippingJpgUrl(editionDate, slug) : null;
+  const pdfUrl = editionDate ? clippingPdfUrl(editionDate, slug) : null;
 
   const encodedUrl = encodeURIComponent(shareUrl);
   const encodedText = encodeURIComponent(`${headline} — The Kurnool Herald`);
@@ -70,8 +70,8 @@ export function ShareToolbar({
     try {
       if (typeof navigator !== "undefined" && navigator.share) {
         try {
-          const resp = await fetch(clippingImgUrl);
-          if (resp.ok) {
+          const resp = clippingImgUrl ? await fetch(clippingImgUrl) : null;
+          if (resp?.ok) {
             const blob = await resp.blob();
             const file = new File(
               [blob],
@@ -126,14 +126,16 @@ export function ShareToolbar({
       {/* Primary Download & Native Share */}
       {parts !== "social" && (
       <div className="flex flex-wrap items-center gap-2">
-        <a
-          href={clippingDownloadUrl}
-          download={`kurnool-herald-${editionDate}-${slug}.jpg`}
-          className="touch-target inline-flex items-center gap-2 rounded-full bg-crimson px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:opacity-90"
-        >
-          <Download className="h-4 w-4" aria-hidden="true" />
-          <span>Download Clipping</span>
-        </a>
+        {clippingImgUrl && (
+          <a
+            href={clippingImgUrl}
+            download={`kurnool-herald-${editionDate}-${slug}.jpg`}
+            className="touch-target inline-flex items-center gap-2 rounded-full bg-crimson px-4 py-2 text-sm font-semibold text-white shadow-sm transition hover:opacity-90"
+          >
+            <Download className="h-4 w-4" aria-hidden="true" />
+            <span>Download Clipping</span>
+          </a>
+        )}
 
         {!compact && pdfUrl && (
           <a
