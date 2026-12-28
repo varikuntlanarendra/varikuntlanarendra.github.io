@@ -1,7 +1,10 @@
 import { ArrowRight, BookOpen, Calendar, Download, Newspaper } from "lucide-react";
 import Link from "next/link";
+import { BreakingLead, BreakingRow } from "@/components/BreakingCards";
+import { ShowUntil } from "@/components/ShowUntil";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
+import { getBreakingArticles, isStillFeatured } from "@/lib/breaking";
 import { formatIndianDate } from "@/lib/constants";
 import {
   getActiveSections,
@@ -15,6 +18,7 @@ export default function HomePage() {
   const sections = getActiveSections();
   const latest = getLatestPublishedEdition();
   const allEditions = getPublishedEditions();
+  const breaking = getBreakingArticles().filter(isStillFeatured);
   const bundle = latest ? getEditionBundle(latest.editionDate) : null;
 
   if (!bundle) {
@@ -66,6 +70,24 @@ export default function HomePage() {
       />
 
       <main id="main-content" className="mx-auto w-full max-w-6xl px-4 py-8 sm:py-10 space-y-14">
+        {/* Current breaking news, above the day's paper until its time is over */}
+        {breaking[0] && (
+          <ShowUntil until={breaking[0].featuredUntil}>
+            <section aria-label="Breaking news">
+              <BreakingLead article={breaking[0]} />
+              {breaking.length > 1 && (
+                <div className="mt-4 grid gap-x-10 sm:grid-cols-2">
+                  {breaking.slice(1, 5).map((b) => (
+                    <ShowUntil key={b.slug} until={b.featuredUntil}>
+                      <BreakingRow article={b} />
+                    </ShowUntil>
+                  ))}
+                </div>
+              )}
+            </section>
+          </ShowUntil>
+        )}
+
         {/* 1. Hero: Asymmetrical Lead Story + Clean Today's E-Paper Replica */}
         <section aria-labelledby="lead-edition-heading">
           <div className="grid gap-10 lg:grid-cols-12 items-start">
